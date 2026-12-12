@@ -37,9 +37,9 @@
 }
 
 .recentsIcon_c99c29,
-.trailing_3zSH5d > .anchor_R6ReNl,  /* Help button */
-.trailing_3zSH5d > .clickable_c99c29,  /* Inbox button */
-.trailing_3zSH5d > .clickable_ybUK7Z,  /* Snapshot button */
+.trailing_3zSH5d > .anchor_R6ReNl, /* Help button */
+.trailing_3zSH5d > .clickable_c99c29, /* Inbox button */
+.trailing_3zSH5d > .clickable_ybUK7Z, /* Snapshot button */
 .winButtons_3zSH5d > div {
     height: var(--space-32);
     background: var(--window-colour);
@@ -49,9 +49,9 @@
 }
 
 .recentsIcon_c99c29:hover,
-.trailing_3zSH5d > .anchor_R6ReNl:hover,  /* Help button */
-.trailing_3zSH5d > .clickable_c99c29:hover,  /* Inbox button */
-.trailing_3zSH5d > .clickable_ybUK7Z:hover,  /* Snapshot button */
+.trailing_3zSH5d > .anchor_R6ReNl:hover, /* Help button */
+.trailing_3zSH5d > .clickable_c99c29:hover, /* Inbox button */
+.trailing_3zSH5d > .clickable_ybUK7Z:hover, /* Snapshot button */
 .winButtons_3zSH5d > div:hover {
     background: transparent;
     transition: 0.1s;
@@ -101,9 +101,9 @@
 }
 
 .tabActive_ve0N80, .tabActive_ve0N80:hover {
-    background: rgba(251, 84, 84, 0.9) !important;
+    background: rgba(var(--accentcolor), 0.9) !important;
 }
 
 .tab_ve0N80 {
-    background: var(--window-colour);
+    background: var(--window-colour) !important;
 }
