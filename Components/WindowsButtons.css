@@ -94,3 +94,16 @@
 .leading_3zSH5d::before {
     margin-left: calc(max(var(--window-margin), 4px));
 }
+
+/* New ugly tab stuff */
+.tabBar_lg7KTV {
+    background: transparent !important;
+}
+
+.tabActive_ve0N80, .tabActive_ve0N80:hover {
+    background: rgba(251, 84, 84, 0.9) !important;
+}
+
+.tab_ve0N80 {
+    background: var(--window-colour);
+}
